@@ -1,0 +1,6 @@
+{
+  "name": "rhehdrms97-claude-mods",
+  "description": "rhehdrms97's Claude Code mods",
+  "owner": { "name": "rhehdrms97" },
+  "plugins": [{ "name": "usage-bar", "source": "./" }]
+}
