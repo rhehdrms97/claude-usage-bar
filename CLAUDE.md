@@ -13,7 +13,9 @@
 ## 수정할 때 순서
 
 1. 코드를 고칩니다.
-2. `claude plugin validate .`를 실행해 통과하는지 확인합니다. 아이콘이 없다는 경고(ICON_MISSING)는 무시해도 됩니다.
+2. `claude plugin validate .`를 실행해 통과하는지 확인합니다. 아래 두 경고는 의도된 것이니 무시합니다.
+   - 아이콘이 없다는 경고(ICON_MISSING)
+   - `CLAUDE.md at the plugin root is not loaded as project context`: 이 파일은 저장소에서 작업하는 세션용이고, 플러그인 사용자에게 전달할 내용이 아닙니다. skill로 옮기지 마세요.
 3. `.claude-plugin/plugin.json`의 `version`을 올립니다. 버전이 그대로면 자동 업데이트가 새 버전으로 인식하지 않습니다.
    - 버그 수정: `0.1.1` → `0.1.2`
    - 기능 추가: `0.1.x` → `0.2.0`
